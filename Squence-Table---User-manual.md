@@ -10,13 +10,25 @@ The aim of it is to configure different proccess needed including any parameters
 Sequence table: Properties
 
 This table has been designed with 7 columns:
-- column id: is a single autonumeric id
+- column id: simple autonumeric id
 - column menu: is the first level name menu, is a string value
 - column submenu: is the second level name menu (submenu), is a string value
 - column submenu position: indicates the submenu position, is a integer value 
 - column sequence order: indicates the order of this proccess in the list, is a integer value 
 - column command: the system command will run, is a string value
 - column loop: to set how many times to run a proccess brefore to the next in the list, is an integer value
+
+The sintaxis of the command string
+
+To set a correct row in the ST is needed to know a simple sintaxis rule to define the string in command column to create correctly an eventually context menu. A tipical running command presentes a very simple structure in a terminal: 
+
+user@I7-system ~ $ program [par 1] [par 2] ... [par n]
+
+In the command field the sintaxis is very similar with a small diference: replace [] for <>, and decribe the parameter between them. Finally the command before it must be write on this way:
+
+program <explanation for parameter 1> <explanation for parameter 2> ... <explanation for parameter n>
+
+The string beteween the <> will be shown in the graphic context menu to make an a dynamic entrie.
 
 
 
