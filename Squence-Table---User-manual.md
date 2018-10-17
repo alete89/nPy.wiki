@@ -23,7 +23,7 @@ The ST application one proccess must be defined in one row. So, we define a list
 
 The Syntax of the Command String
 
-As simple at it looks, is posible to fill every gap in the command column in ST.
+As simple as it looks, is posible to fill every gap in the command column in ST. You can run a simple system command filling the cell. You can also run a complex command using parameters, exactly the same as you do a regular system terminal.
 
 
 
