@@ -4,7 +4,7 @@ The ST represents the core of the nPy application. The table structure is a simp
 
 The porpouse of its edditing table is to solve three diferents problems: firstone is to create a complex proccess sequence to run in a queue, with no maximum parameters defined, secondone is to create a graphic entrie in the main menu, and the thirdone is to do it in a graphic and a simple way.
 
-The aim of it is to configure different proccess needed including any parameters for each process, and run all those process one after another, in a single click. The correct configuration will create an entrie in the main menu, and will create context menu for each parameter seted in the table.
+The aim of it is to configure different proccess needed including any parameters for each one, and run all those process one after another, in a single click. The correct configuration will create an entrie in the main menu, and will create context menu for each parameter seted in the table.
 
 
 Sequence table: Properties
@@ -18,17 +18,23 @@ This table has been designed with 7 columns:
 - column command: the system command will run, is a string value
 - column loop: to set how many times to run a proccess brefore to the next in the list, is an integer value
 
-The sintaxis of the command string
+The ST application one proccess must be defined in one row. So, we define a list of proccess in ST, we number it, and execute in that ascending order.
 
-To set a correct row in the ST is needed to know a simple sintaxis rule to define the string in command column to create correctly an eventually context menu. A tipical running command presentes a very simple structure in a terminal: 
+
+The Syntax of the Command String
+
+As simple at it looks, is posible to fill every gap in the command column in ST.
+
+
+
+To set a correct row in the ST is needed to know a simple syntax rule to define the string in command column to create correctly an eventually context menu. A tipical running command presents a very simple structure in a terminal. Usually we writea command as follows:
 
 user@I7-system ~ $ program [par 1] [par 2] ... [par n]
 
-In the command field the sintaxis is very similar with a small diference: replace [] for <>, and decribe the parameter between them. Finally the command before it must be write on this way:
+In the command field the syntax is very similar with a small diference: replace [] for <>, and decribe the parameter between them. Finally the command before it must be writen on this way:
 
 program <explanation for parameter 1> <explanation for parameter 2> ... <explanation for parameter n>
 
-The string beteween the <> will be shown in the graphic context menu to make an a dynamic entrie.
-
-
+The string beteween the < string > will be shown in the graphic context menu, building a dynamic form.
+Every 
 
