@@ -25,14 +25,14 @@ The Syntax of the Command String
 
 As simple as it looks, is posible to fill every gap in the command column. You can run a simple system command filling the cell. You can also run a complex command using parameters, exactly the same as you do a regular system terminal. 
 
-Is posible to create context menu to set parameter for a command. To set a correct row in the ST is needed to know a simple syntax rule to define the string in command column to create correctly a context menu. A tipical running command presents a very simple structure in a terminal. Usually we writea command as follows:
+Is posible to create a context menu to set any diferent parameters in a command. To set a correct row in the ST is needed to know a simple syntax rule to define the string in command column to create correctly a context menu. A tipical running command presents a very simple structure in a terminal. Usually we write commands as follows:
 
 user@I7-system ~ $ program [par 1] [par 2] ... [par n]
 
-In the command field the syntax is very similar with a small diference: replace [] for <>, and decribe the parameter between them. Finally the command before it must be writen on this way:
+In the command field in ST the syntax is very similar with a small diference: replace [] for <>, and describe the parameter between them. Finally the command before it must be writen on this way:
 
 program <explanation for parameter 1> <explanation for parameter 2> ... <explanation for parameter n>
 
-The string beteween the < string > will be shown in the graphic context menu, building a dynamic form.
-Every 
+The string beteween the < string > will be shown in the graphic context menu as a short message, building a dynamic form.
+
 
