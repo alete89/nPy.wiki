@@ -29,10 +29,10 @@ Is posible to create a context menu to set any diferent parameters in a command.
 
 user@I7-system ~ $ program [par 1] [par 2] ... [par n]
 
-In the command field in ST the syntax is very similar with a small diference: replace [] for <>, and describe the parameter between them. Finally the command before it must be writen on this way:
+In the command field in ST the syntax is very similar with a small diference: replace [] for <>, and describe the parameter between them. Finally the command before must be writen as follows:
 
 program <explanation for parameter 1> <explanation for parameter 2> ... <explanation for parameter n>
 
-The string beteween the < string > will be shown in the graphic context menu as a short message, building a dynamic form.
+The string beteween the < > will be shown in the graphic context menu as a short message, in a built dynamic form.
 
 
