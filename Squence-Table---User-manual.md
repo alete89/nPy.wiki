@@ -23,16 +23,21 @@ In the ST application, one proccess must be defined in one row. So, we define a 
 
 The Syntax of the Command String
 
-As simple as it looks, is posible to fill every gap in the command column. You can run a simple system command filling the cell. You can also run a complex command using parameters, exactly the same as you do a regular system terminal. 
+As simple as it looks, is posible to fill every gap in the command column. You can run a simple system command filling the cell. You can also run a complex command using parameters, exactly the same as you do in a regular system terminal. 
 
-Is posible to create a context menu to set any diferent parameters in a command. To set a correct row in the ST is needed to know a simple syntax rule to define the string in command column to create correctly a context menu. A tipical running command presents a very simple structure in a terminal. Usually we write commands as follows:
+Is posible to create a context menu to set any diferent parameters on the fly for any command. To set a correct row in the ST is needed to know a simple syntax rule to define the string in the command column to create properly an a useful context menu. A tipical running command presents a very simple structure in a terminal. Usually we write commands as follows:
 
 user@I7-system ~ $ program [par 1] [par 2] ... [par n]
 
-In the command field in ST the syntax is very similar with a small diference: replace [] for <>, and describe the parameter between them. Finally the command before must be writen as follows:
+In the command field the syntax is very similar with a small diference: replace [] for <>, and describe the parameter between them. Finally the command before must be written as follows:
 
 program <explanation for parameter 1> <explanation for parameter 2> ... <explanation for parameter n>
 
 The string beteween the < > will be shown in the graphic context menu as a short message, in a built dynamic form.
+After those settings, nPy will be ready to launch lists of programs, commands, scrips, and so on. Anything you can launch from a terminal.
+
+ST and the Main Menu
+
+When a proccess is seted in the ST, one button is added in de the main menu. If the command seted in a row is a simple system command or program, nPy will launch immediately and will show the standard output.
 
 
