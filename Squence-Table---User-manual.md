@@ -18,16 +18,14 @@ This table has been designed with 7 columns:
 - column command: the system command will run, is a string value
 - column loop: to set how many times to run a proccess brefore to the next in the list, is an integer value
 
-The ST application one proccess must be defined in one row. So, we define a list of proccess in ST, we number it, and execute in that ascending order.
+In the ST application, one proccess must be defined in one row. So, we define a list of proccess in ST. We number it, and execute in that ascending order.
 
 
 The Syntax of the Command String
 
-As simple as it looks, is posible to fill every gap in the command column in ST. You can run a simple system command filling the cell. You can also run a complex command using parameters, exactly the same as you do a regular system terminal.
+As simple as it looks, is posible to fill every gap in the command column. You can run a simple system command filling the cell. You can also run a complex command using parameters, exactly the same as you do a regular system terminal. 
 
-
-
-To set a correct row in the ST is needed to know a simple syntax rule to define the string in command column to create correctly an eventually context menu. A tipical running command presents a very simple structure in a terminal. Usually we writea command as follows:
+Is posible to create context menu to set parameter for a command. To set a correct row in the ST is needed to know a simple syntax rule to define the string in command column to create correctly a context menu. A tipical running command presents a very simple structure in a terminal. Usually we writea command as follows:
 
 user@I7-system ~ $ program [par 1] [par 2] ... [par n]
 
