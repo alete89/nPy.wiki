@@ -1,10 +1,10 @@
-Sequence Table (ST)
+nPy Sequence Table (ST)
 
-The ST represents the core of the nPy application. The table structure is a simple way to store information to configure system processes (it means is posible to put in order any proccess that you can run in a terminal) as much as to configure information to create a graphic menu.
+The ST represents the core of the nPy application. The table structure is a simple way to store information to configure system processes (it means is posible to put in order any proccess that you can run in a terminal) as much as to configure information to create a graphical menu.
 
-The porpouse of its edditing table is to solve three diferents problems: firstone is to create a complex proccess sequence to run in a queue, with no maximum parameters defined, secondone is to create a graphic entrie in the main menu, and the thirdone is to do it in a graphic and a simple way.
+The porpouse of its edditing table is to solve three diferents problems: firstone is to create a complex proccess sequence to run in a queue -with no maximum parameters defined-. Secondone is to create a graphical entrie in the main menu, and the thirdone is to do it friendly and a simple way.
 
-The aim of it is to configure different proccess needed including any parameters for each one, and run all those process one after another, in a single click. The correct configuration will create an entrie in the main menu, and will create context menu for each parameter seted in the table.
+The aim of it is to configure different proccesses needed, including any parameters for each one, and run all those process one after another, in a single click. The correct configuration will create an entrie in the main menu, and will create context menu for each parameter seted in the table.
 
 
 Sequence table: Properties
@@ -35,6 +35,7 @@ program <explanation for parameter 1> <explanation for parameter 2> ... <explana
 
 The string beteween the < > will be shown in the graphic context menu as a short message, in a built dynamic form.
 After those settings, nPy will be ready to launch lists of programs, commands, scrips, and so on. Anything you can launch from a terminal.
+
 
 ST and the Main Menu
 
