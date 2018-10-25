@@ -43,7 +43,7 @@ When a proccess is seted in the ST, one button is added in de the main menu. If 
 
 At the Proccess tab, nPy shows two fields: Current Procsess and Standard Output. The firstone shows the current proccess in the list seted in ST. The second one is the Standard Output for each proccess in the list. 
 
-Is posible to stop the proccess in the list and to continue with the next, using the 'kill proccess' button.
+Is posible to stop any proccess and to continue with the next, using the 'kill proccess' button.
 
 
 
