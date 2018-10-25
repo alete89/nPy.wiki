@@ -11,11 +11,11 @@ The configuration of that list is a graphical application. A table application w
 
 **nPy Elements**
 
-At the beggening nPy presentes a first main window divided by two seccions: a treeview and a tab section.
+At the beginning nPy presents a first main window divided by two sections: a tree view and a tab section.
 
-Treeview is a convencional application. It allows to te user to navegate around the directories, and open a text file in te text editor application embebbed.
+Tree view is a conventional application. It allows to te user to navigate around the directories, and open a text file in the text editor application embedder.
 
 The tab section includes three applications:
-- processes 
+- Processes 
 - Text editor 
 - Configuration
