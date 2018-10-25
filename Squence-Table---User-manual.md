@@ -45,11 +45,13 @@ At the process tab, nPy shows two fields: _Current Process_ and _Standard Output
 
 Is possible to stop any process and to continue with the next, using the _kill process_ button.
 
+
 **A single execution process**
 
 A list of processes will be executed in order, one after another. It means something important: nPy can't launch more than one process setted in the ST at a time. This point has been a design decision to guarantee that nPy -as a launcher program- does not modify or interfere anything on a running current process.
 
 
+**Relative directories**
 
 
 
