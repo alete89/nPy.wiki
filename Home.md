@@ -26,3 +26,5 @@ The tab section includes three applications:
 This tab shows two fields configured as outputs. _Current Process_ indicates which process is running.
 The _Standard Output_ shows the process in real time as shows in a regular system terminal.
 
+Is possible to stop any process in any time and continue with the next process in the list using the 'Kill process' button, as much as clean the terminal to start a new list of process simply pressing the 'Clean terminal' button.
+
