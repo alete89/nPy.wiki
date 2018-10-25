@@ -8,6 +8,8 @@ The aim of the project is to build a graphic environment to design any complex s
 
 The configuration of that list is a graphical application. A table application will allow to the user to create any number of lists of processes, define its order, editing and delete lines. 
 
+Is possible to launch nPy in almost every operative system. It has been proved in Windows 8 and windows 10, and linux Ubuntu 18.04, linux Mint 17.2, linux Debian 8.x, even Raspbian for Raspberry Pi and others.
+
 
 **nPy Elements**
 
@@ -27,6 +29,7 @@ This tab shows two fields configured as outputs. _Current Process_ indicates whi
 The _Standard Output_ shows the process in real time as shows in a regular system terminal.
 
 Is possible to stop any process in any time and continue with the next process in the list using the _Kill process_ button, as much as clean the terminal to start a new list of process simply pressing the _Clean terminal_ button.
+
 
 **Text Editor**
 
