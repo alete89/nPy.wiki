@@ -26,5 +26,10 @@ The tab section includes three applications:
 This tab shows two fields configured as outputs. _Current Process_ indicates which process is running.
 The _Standard Output_ shows the process in real time as shows in a regular system terminal.
 
-Is possible to stop any process in any time and continue with the next process in the list using the 'Kill process' button, as much as clean the terminal to start a new list of process simply pressing the 'Clean terminal' button.
+Is possible to stop any process in any time and continue with the next process in the list using the _Kill process_ button, as much as clean the terminal to start a new list of process simply pressing the _Clean terminal_ button.
+
+**Text Editor**
+
+nPy was created to provide an entire environment to execute complex command lists with any parameters. But to provide an entire workbench we includes an simple but powerful text editor. Its purpose is to work as an assistant to view and edit the in-files and out-files in every process defined. This application is not a regular text editor, it was considered as a small programming application. This editor has a highlighter font for a python programming dedicated. 
+
 
