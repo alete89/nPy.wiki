@@ -33,6 +33,15 @@ Is possible to stop any process in any time and continue with the next process i
 
 **Text Editor**
 
-nPy was created to provide an entire environment to execute complex command lists with any parameters. But to provide an entire workbench we includes an simple but powerful text editor. Its purpose is to work as an assistant to view and edit the in-files and out-files in every process defined. This application is not a regular text editor, it was considered as a small programming application. This editor has a highlighter font for a python programming dedicated. 
+nPy was created to provide an entire environment to execute complex command lists with any parameters. To provide an entire workbench we includes an simple but powerful text editor. Its purpose is to work as an assistant to view and edit the in-files and out-files in every process defined. This application is not a regular text editor, it was considered as a small programming application with a highlighter font for a python programming dedicated. 
+
+**Application**
+
+The third tab is an special section. It presents to tabs in there: _Sequence Table_ and _Environment_.
+
+First tab shows the sequence table application which helps to the user to set the list of processes.
+
+The second tab allows to the user to change the root path and the initial path to set the initial position in the tree view application.
 
 
+ 
