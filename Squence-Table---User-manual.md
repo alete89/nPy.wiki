@@ -41,9 +41,9 @@ After those settings, nPy will be ready to launch lists of programs, commands, s
 
 When a process is setted in the ST, one button is added in de the main menu. If the command setted in a row is a simple system command or program, nPy will launch immediately and will show the standard output. If the command has been setted with parameters, nPy will create a context menu before launching. 
 
-At the process tab, nPy shows two fields: Current Process and Standard Output. The first one shows the current process in the list setted in ST. The second one is the Standard Output for each process in the list. 
+At the process tab, nPy shows two fields: _Current Process_ and _Standard Output_. The first one shows the current process in the list setted in ST. The second one is the standard sutput for each process in the list. 
 
-Is possible to stop any process and to continue with the next, using the 'kill process' button.
+Is possible to stop any process and to continue with the next, using the _kill process_ button.
 
 
 
