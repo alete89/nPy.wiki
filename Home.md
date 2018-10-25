@@ -16,6 +16,13 @@ At the beginning nPy presents a first main window divided by two sections: a tre
 Tree view is a conventional application. It allows to te user to navigate around the directories, and open a text file in the text editor application embedder.
 
 The tab section includes three applications:
-- Processes 
+- Process
 - Text editor 
 - Configuration
+
+
+**Process**
+
+This tab shows two fields configured as outputs. _Current Process_ indicates which process is running.
+The _Standard Output_ shows the process in real time as shows in a regular system terminal.
+
