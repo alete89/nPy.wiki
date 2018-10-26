@@ -2,7 +2,7 @@
 
 The ST represents the core of the nPy application. The table structure is a simple way to store information to configure system processes (it means is possible to put in order any process that you can run in a terminal) as much as to configure information to create a graphical menu.
 
-The porpoise of its editing table is to solve three different problems: first one is to create a complex process sequence to run in a queue -with no maximum parameters defined-. Second one is to create a graphical entire in the main menu, and the third one is to do it friendly and a simple way.
+The purpose of its editing table is to solve three different problems: first one is to create a complex process sequence to run in a queue -with no maximum parameters defined-. Second one is to create a graphical entire in the main menu, and the third one is to do it friendly and a simple way.
 
 The aim of it is to configure different processes needed, including any parameters for each one, and run all those process one after another, in a single click. The correct configuration will create an entire in the main menu, and will create context menu for each parameter setted in the table.
 
