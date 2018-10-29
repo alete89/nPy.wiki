@@ -22,7 +22,7 @@ This table has been designed with 7 columns:
 In the ST application, one process must be defined in one row. So, we define a list of process in ST. We number it, and execute in that ascending order.
 
 
-**The Syntax of the Command String**
+**Command String Syntax**
 
 As simple as it looks, is possible to fill every gap in the command column. You can run a simple system command filling the cell. You can also run a complex command using parameters, exactly the same as you do in a regular system terminal. 
 
