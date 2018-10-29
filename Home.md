@@ -2,19 +2,19 @@
 
 **Description**
 
-nPy is a configurable graphic interface written in Python 2.7 and PyQt4 that enables the addition of (allows you to add) any program or command into its menu (to later) and launch it subsequently, capturing and showing (its) the standard output produced in the main screen.
+nPy is a configurable graphic interface written in Python 2.7 and PyQt4 that enables the addition of any program or command into its menu and launch it subsequently, capturing and showing the standard output produced in the main screen.
 
-The aim of the project is to build a graphical environment to design any complex (sequences of process) sequence of processes, and launch (them) it as a list, enabling the (allowing to) change of any parameter for each system command or program.
+The aim of the project is to build a graphical environment to design any complex sequence of processes, and launch it as a list, enabling the change of any parameter for each system command or program.
 
-nPy provides a graphical solution. A dynamic table application will allow (to) the user to create any list of processes, defining its order and parameters, (allowing) enabling the edition and (deleting) deletion of rows as (it needs.) needed.
+nPy provides a graphical solution. A dynamic table application will allow the user to create any list of processes, defining its order and parameters, enabling the edition and deletion of rows as needed.
 
-It is (Is) possible to launch nPy in almost every (operative) operating system. It has been proved in Windows 8 and windows 10, and linux Ubuntu 18.04, linux Mint 17.2, linux Debian 8.x, even Raspbian for Raspberry Pi and others.
+It is possible to launch nPy in almost every operating system. It has been proved in Windows 8 and windows 10, and linux Ubuntu 18.04, linux Mint 17.2, linux Debian 8.x, even Raspbian for Raspberry Pi and others.
 
 **nPy Elements**
 
-At the beginning nPy presents a (first) main window divided (by) into two sections: a tree view and a tab section.
+At the beginning nPy presents a main window divided into two sections: a tree view and a tab section.
 
-The tree view is a conventional application. It allows (to) the user to navigate through (around) the directories, and open a text file in the embedded text editor application (embedded).
+The tree view is a conventional application. It allows the user to navigate through the directories, and open a text file in the embedded text editor application.
 
 The tab section includes three applications:
 
@@ -24,13 +24,13 @@ The tab section includes three applications:
 
 **Process**
 
-This tab shows two fields configured as outputs. The Current Process indicates which process of the list is running. The Standard Output shows the process in real time as (shows) shown in a regular system terminal.
+This tab shows two fields configured as outputs. The Current Process indicates which process of the list is running. The Standard Output shows the process in real time as shown in a regular system terminal.
 
-It is possible to stop any process at (in) any time and continue with the next in the list using the Kill process button, as (much) well as to clean the terminal to start a new list of process by simply pressing the Clean terminal button.
+It is possible to stop any process at any time and continue with the next in the list using the Kill process button, as well as to clean the terminal to start a new list of process by simply pressing the Clean terminal button.
 
 **Text Editor**
 
-nPy was created to provide (an entire) a flexible environment to execute complex command lists with any parameters. In order to provide (an entire workbench) such environment we include a simple but powerful text editor. Its purpose is to work as an assistant to view and edit the in-files and out-files in every process defined. This application is not a regular text editor; it was conceived (considered) as a small programming application with a highlighter font.
+nPy was created to provide a flexible environment to execute complex command lists with any parameters. In order to provide such environment we include a simple but powerful text editor. Its purpose is to work as an assistant to view and edit the in-files and out-files in every process defined. This application is not a regular text editor; it was conceived as a small programming application with a highlighter font.
 
 **Application**
 
