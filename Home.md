@@ -6,7 +6,7 @@ nPy is a configurable graphic interface written in Python 2.7 and PyQt4 that all
 
 The aim of the project is to build a graphical environment to design any complex sequences of process, and launch them as a list, allowing to change parameter for each system command or program. 
 
-nPy provide a graphical solution. A dynamic table application will allow to the user to create any number of lists of processes, defining its order and parameters, allowing the edition and deleting rows as it needs.
+nPy provide a graphical solution. A dynamic table application will allow to the user to create any list of processes, defining its order and parameters, allowing the edition and deleting rows as it needs.
 
 Is possible to launch nPy in almost every operative system. It has been proved in Windows 8 and windows 10, and linux Ubuntu 18.04, linux Mint 17.2, linux Debian 8.x, even Raspbian for Raspberry Pi and others.
 
