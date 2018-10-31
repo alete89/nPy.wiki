@@ -1,6 +1,6 @@
 **nPy Sequence Table (ST)**
 
-The ST represents the core of the nPy application. The table structure is a simple way to store information to configure system processes (it means is possible to put in order any process that you can run in a terminal) as much as to configure information to create a graphical menu.
+The ST represents the core of the nPy application. The table structure is a simple way to store information to configure system processes (it means is possible to put in order any process that you can run in a terminal) as well as to configure information to create a graphical menu.
 
 The purpose of its editing table is to solve three different problems: first one is to create a complex process sequence to run in order, with no maximum parameters defined. Second one is to create a graphical options in the main menu, and the third one is to do it friendly and a simple way.
 
