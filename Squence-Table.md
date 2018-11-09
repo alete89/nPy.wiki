@@ -63,7 +63,8 @@ id;menu;submenu;posicion en menu;orden en secuencia;comando;loop
 5;Example Menu;Python parameters test;2;1;python ./scripts/parameters.py <un param><otro param>;1
 6;Example Menu;Python GPS;4;1;python ../../Desktop/donde.py;1
 `
-finally, there is no limit defined to add files to theST.
+
+Finally, there is no limit defined to add files to theST.
 
 
 **ST and the Main Menu**
