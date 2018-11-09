@@ -39,16 +39,31 @@ After those settings, nPy will be ready to launch lists of programs, commands, s
 
 
 **Setting and ordering the main menu**
+
 Is possible to configure the main menu arbitrarily filling correctly the columns _menu_, _submenu_, _submenu position_ and _sequence order_.
 
 If we consider a menu and its submenus as a set and subsets system, we can order the information as levels. nPy has been create to configure until a second level (as a third level we have the context menu).
 
 The _menu_ column is a string type value, and will show the text at the front of the main menu. This is the first level.
 
-A second level is given by the values _submenu_ and the _submenu position_: _submenu_ is a string type value and will be shown inside the first level. Its corresponding _submenu position_ indicates the position in that menu and it is marked with a integer value.
+A second level is given by the values _submenu_ and the _submenu position_: _submenu_ is a string type value and its button will be shown inside the first level. Its corresponding _submenu position_ indicates the position in that menu and it is marked with a integer value.
 
-So the ST will be a table 
+_A Simple Example_
 
+The next exmaple will creat two buttons in the main menu: _Draw program_ and _Example Menu_. Inside the _Example Menu_ option, will be listed three buttons: _Sequence test_, _Python parameters test_ and _Python GPS_.
+
+Inside the _Sequence test_ submenu nPy will run three process ordered by _submenu position_.
+
+`
+id;menu;submenu;posicion en menu;orden en secuencia;comando;loop
+1;Draw program;gimp;1;1;gimp;1
+2;Example Menu;Sequence test;1;2;python /home/alete/git/PyCGI/scripts/simple_print.py;1
+3;Example Menu;Sequence test;2;3;python ./scripts/print_loop.py;1
+4;Example Menu;Sequence test;3;4;python ./scripts/donde.py;1
+5;Example Menu;Python parameters test;2;1;python ./scripts/parameters.py <un param><otro param>;1
+6;Example Menu;Python GPS;4;1;python ../../Desktop/donde.py;1
+`
+finally, there is no limit defined to add files to theST.
 
 
 **ST and the Main Menu**
