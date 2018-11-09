@@ -51,7 +51,8 @@ Is possible to stop any process and to continue with the next, using the _kill p
 
 A list of processes will be executed in order, one after another. It means something important: nPy can't launch more than one process setted in the ST at a time. This point has been a design decision to guarantee nPy -as a launcher program- does not modify or interfere anything on a running current process.
 
-A single execution program will create a simple button with no context menu. It means the sequence will start mediately 
+A single execution program will create a simple button with no context menu. It means the sequence will start immediately showing the output. 
+
 
 **The Standard Output**
 
