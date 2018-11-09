@@ -49,8 +49,16 @@ Is possible to stop any process and to continue with the next, using the _kill p
 
 **A single execution process**
 
-A list of processes will be executed in order, one after another. It means something important: nPy can't launch more than one process setted in the ST at a time. This point has been a design decision to guarantee that nPy -as a launcher program- does not modify or interfere anything on a running current process.
+A list of processes will be executed in order, one after another. It means something important: nPy can't launch more than one process setted in the ST at a time. This point has been a design decision to guarantee nPy -as a launcher program- does not modify or interfere anything on a running current process.
 
-nPy will show the standard output for the current process, qhich one is running. Whe a process listed ends and continue with the next, nPy will notice to the user. 
+A single execution program will create a simple button with no context menu. It means the sequence will start mediately 
+
+**The Standard Output**
+
+nPy will show the standard output for the current process, which one is running. When a process listed ends and continue with the next, nPy will notice to the user and will start to send de new current process to the standard output. 
+
+Is possible to catch all the output in the field because is a text field. So, is possible to copy and edit using the text editor. Many times is necessary to know the complete output. nPy provides a simple solution to capture all the outputs in sequence, one after another.
+
+
 
 
