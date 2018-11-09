@@ -38,6 +38,19 @@ The string between the < > will be shown in the graphic context menu as a short 
 After those settings, nPy will be ready to launch lists of programs, commands, scripts, and so on. Anything you can launch from a terminal.
 
 
+**Setting and ordering the main menu**
+Is possible to configure the main menu arbitrarily filling correctly the columns _menu_, _submenu_, _submenu position_ and _sequence order_.
+
+If we consider a menu and its submenus as a set and subsets system, we can order the information as levels. nPy has been create to configure until a second level (as a third level we have the context menu).
+
+The _menu_ column is a string type value, and will show the text at the front of the main menu. This is the first level.
+
+A second level is given by the values _submenu_ and the _submenu position_: _submenu_ is a string type value and will be shown inside the first level. Its corresponding _submenu position_ indicates the position in that menu and it is marked with a integer value.
+
+So the ST will be a table 
+
+
+
 **ST and the Main Menu**
 
 When a process is setted in the ST, one button is added in the main menu. If the command setted in a row is a simple system command or program, nPy will launch immediately and will show the standard output. If the command has been setted with parameters, nPy will create a context menu before launching. 
@@ -59,6 +72,11 @@ A single execution program will create a simple button with no context menu. It 
 nPy will show the standard output for the current process, which one is running. When a process listed ends and continue with the next, nPy will notice to the user and will start to send de new current process to the standard output. 
 
 Is possible to catch all the output in the field because is a text field. So, is possible to copy and edit using the text editor. Many times is necessary to know the complete output. nPy provides a simple solution to capture all the outputs in sequence, one after another.
+
+
+**Customizing the ST**
+
+The ST application writes a simple .csv file saved in the nPy main directory. If its necessary to change the settings for a complete different lists of processes, it can be setted by beforehand and simply switchintg the .csv files, one by another.
 
 
 
