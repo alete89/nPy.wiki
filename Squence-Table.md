@@ -1,5 +1,5 @@
 **nPy Sequence Table (ST)**
-
+---------------------------
 The ST represents the core of the nPy application. The table structure is a simple way to store information to configure system processes (it means is possible to put in order any process that you can run in a terminal) as well as to configure information to create a graphical menu.
 
 The purpose of its editing table is to solve three different problems: first one is to create a complex process sequence to run in order, with no maximum parameters defined. Second one is to create a graphical options in the main menu, and the third one is to do it friendly and a simple way.
@@ -8,7 +8,7 @@ The aim of it is to configure different processes needed, including any paramete
 
 
 **Sequence table: Properties**
-
+------------------------------
 This table has been designed with 7 columns:
 
 - _id_: simple auto numeric id
@@ -23,7 +23,7 @@ In the ST application, one process must be defined in one row. So, we define a l
 
 
 **Command String Syntax**
-
+-------------------------
 As simple as it looks, is possible to fill every gap in the command column. You can run a simple system command filling the cell. You can also run a complex command using parameters, exactly the same as you do in a regular system terminal. 
 
 Is possible to create a context menu to set any different parameters on the fly for any command. To set a correct row in the ST is needed to know a simple syntax rule to define the string in the command column to create properly an a useful context menu. A typical running command presents a very simple structure in a terminal. Usually we write commands as follows:
@@ -39,7 +39,7 @@ After those settings, nPy will be ready to launch lists of programs, commands, s
 
 
 **Setting and ordering the main menu**
-
+---------------------------------------
 Is possible to configure the main menu arbitrarily filling correctly the columns _menu_, _submenu_, _submenu position_ and _sequence order_.
 
 If we consider a menu and its submenus as a set and subsets system, we can order the information as levels. nPy has been create to configure until a second level (as a third level we have the context menu).
