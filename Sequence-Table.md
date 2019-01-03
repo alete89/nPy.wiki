@@ -68,7 +68,7 @@ Finally, there is no limit defined to add files to theST.
 
 
 **ST and the Main Menu**
-
+------------------------
 When a process is setted in the ST, one button is added in the main menu. If the command setted in a row is a simple system command or program, nPy will launch immediately and will show the standard output. If the command has been setted with parameters, nPy will create a context menu before launching. 
 
 At the process tab, nPy shows two fields: _Current Process_ and _Standard Output_. The first one shows the current process in the list setted in ST. The second one is the standard output for each process in the list.
@@ -77,21 +77,21 @@ Is possible to stop any process and to continue with the next, using the _kill p
 
 
 **A single execution process**
-
+------------------------------
 A list of processes will be executed in order, one after another. It means something important: nPy can't launch more than one process setted in the ST at a time. This point has been a design decision to guarantee nPy -as a launcher program- does not modify or interfere anything on a running current process.
 
 A single execution program will create a simple button with no context menu. It means the sequence will start immediately showing the output. 
 
 
 **The Standard Output**
-
+-----------------------
 nPy will show the standard output for the current process, which one is running. When a process listed ends and continue with the next, nPy will notice to the user and will start to send de new current process to the standard output. 
 
 Is possible to catch all the output in the field because is a text field. So, is possible to copy and edit using the text editor. Many times is necessary to know the complete output. nPy provides a simple solution to capture all the outputs in sequence, one after another.
 
 
 **Customizing the ST**
-
+----------------------
 The ST application writes a simple .csv file saved in the nPy main directory. If its necessary to change the settings for a complete different lists of processes, it can be setted by beforehand and simply switchintg the .csv files, one by another.
 
 
