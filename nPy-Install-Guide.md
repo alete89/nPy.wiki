@@ -1,6 +1,6 @@
 Generals
 --------
-nPy runs over Windows and Linux operative systems (OS). To complete the installation is needed to follow those instructions depending on the OS in use. nPy needs Python 2.7 and PyQT4 framework to run. All those are free software and can be downloaded from every respective official site. 
+nPy runs over Windows and Linux operative systems (OS). To complete the installation is needed to follow instructions depending on the OS in use. nPy needs Python 2.7 and PyQT4 framework to run. All those are free software and can be downloaded from every respective official site. 
 
 - Last Python release:  https://www.python.org/download/releases/2.7/
 - Last PyQT4 release: https://www.riverbankcomputing.com/software/pyqt/download
