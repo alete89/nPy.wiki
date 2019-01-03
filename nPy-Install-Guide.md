@@ -11,6 +11,12 @@ Installation
 Linux system
 ------------
 Almost every linux system comes with python 2.7 preinstalled. In other case you can install it using a system terminal:
+- apt-get install python2.7
+
+PyQT4 usually doesn't comes preinstalled so we must to install. We can use the same way before:
+- apt-get install python-pyqt4
+
+A compact way to install both at the same time:
 - apt-get install python2.7 python-pyqt4
 
 Windows System
