@@ -1,7 +1,8 @@
 **Welcome to the nPy wiki!**
+----------------------------
 
 **Description**
--------------
+---------------
 nPy is a configurable graphic interface written in Python 2.7 and PyQt4 that enables the addition of any program or command into its menu and launch it subsequently, capturing and showing the standard output produced in the main screen.
 
 The aim of the project is to build a graphical environment to design any complex sequence of processes, and launch it as a list, enabling the change of any parameter for each system command or program.
@@ -23,7 +24,7 @@ The tab section includes three applications:
     - Configuration
 
 **Process**
-----------------
+-----------
 This tab shows two fields configured as outputs. The Current Process indicates which process of the list is running. The Standard Output shows the process in real time as shown in a regular system terminal.
 
 It is possible to stop any process at any time and continue with the next in the list using the Kill process button, as well as to clean the terminal to start a new list of process by simply pressing the Clean terminal button.
