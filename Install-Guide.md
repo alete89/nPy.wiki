@@ -8,6 +8,9 @@ nPy runs over Windows and Linux operative systems (OS). To complete the installa
 Installation
 ------------
 
+file:///home/manuel/Desktop/Screenshot%20at%202019-01-03%2023-04-49.png
+
+
 Linux system
 ------------
 Almost every linux system comes with python 2.7 preinstalled. In other case you can install it using a system terminal:
