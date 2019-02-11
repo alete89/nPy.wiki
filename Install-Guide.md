@@ -31,4 +31,7 @@ Optionally pip to install the packages. Pip is a dedicated python package system
 
 pip install python2.7 pyqt4
 
+Under Windows systems, pip wont find PyQt4 to install, .whl are provided here:
+https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyqt4
+
 
