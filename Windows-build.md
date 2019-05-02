@@ -23,7 +23,7 @@ move it to: `~/.wine/drive_c/Python27`
 
 ### Build .exe
 cd into nPy folder
-`wine ~/.wine/drive_c/Python27/Scripts/pyinstaller.exe --onefile -p "C:\Python27\Lib\site-packages\PyQt4" nPy.py`
+`wine ~/.wine/drive_c/Python27/Scripts/pyinstaller.exe --onefile --noconsole -p "C:\Python27\Lib\site-packages\PyQt4" nPy.py`
 
 ### Check that it is working for Windows with wine
 `wine ./dist/nPy.exe`
